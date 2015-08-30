@@ -13,6 +13,9 @@ Welcome to the mkn_mcdq wiki!
 Dragon Quest 3 Town & Castle Maps
 http://www.realmofdarkness.net/dq/games/snes/dq3/maps/town
 
+# マインクラフトのバージョン
+1.7.10
+
 # 導入MOD（候補）
 * Bamboo
 http://forum.minecraftuser.jp/viewtopic.php?t=172
