@@ -12,3 +12,19 @@ Welcome to the mkn_mcdq wiki!
 # 関連URL
 Dragon Quest 3 Town & Castle Maps
 http://www.realmofdarkness.net/dq/games/snes/dq3/maps/town
+
+# 導入MOD（候補）
+* Bamboo
+http://forum.minecraftuser.jp/viewtopic.php?t=172
+* BiblioCraft
+http://www.bibliocraftmod.com
+* Carpenter's Blocks
+http://www.carpentersblocks.com
+* Decocraft
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292016-decocraft-2-1-decorations-for-minecraft-50-more
+* MapleTree（FillBlankTNT）
+http://forum.minecraftuser.jp/viewtopic.php?t=6984
+* CustomNPCs
+http://www26.atwiki.jp/minecraft/pages/878.html
+* TooManyItems
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272385-toomanyitems-the-inventory-editor-and-more-1-8
