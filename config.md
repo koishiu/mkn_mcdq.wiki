@@ -1,10 +1,9 @@
 #マインクラフトの設定
+マインクラフトについてはこちらの日本Wikiを参照ください。
+→ [Minecraftとは？](http://www26.atwiki.jp/minecraft/pages/1061.html#id_a5001db4)
 
 ## マインクラフトのバージョン
 **1.7.10**
-
-マインクラフトについてはこちらの日本Wikiを参照ください。
-→ [Minecraftとは？](http://www26.atwiki.jp/minecraft/pages/1061.html#id_a5001db4)
 
 プロジェクトDQに参加するには以下のForgeとMODが必要です。
 
