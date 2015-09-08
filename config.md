@@ -67,7 +67,7 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292016-
 ページ中ほど「Downloads 1.7.10 ALSO WORKS for 1.7.2？＞Download for 1.7.10」
 http://curse.com/mc-mods/minecraft/decocraft2/2254063
 ***
-### MapleTree（FillBlankTNT）
+### MapleTree
 #### 紹介ページ
 http://forum.minecraftuser.jp/viewtopic.php?t=6984
 #### ダウンロードリンク
@@ -93,13 +93,13 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272385-
 #### ダウンロードリンク
 More download versions＞For 1.7.10 Forge version
 http://adf.ly/qLNb6
-
+***
 ### VoxelMap
 #### 紹介ページ
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2261180-voxelmap-1-8-1-7-10-1-6-4-a-minimap-and-worldmap
 #### ダウンロードリンク
 http://minecraft.curseforge.com/mc-mods/225179-voxelmap/files
-
+***
 ### Liteloader
 #### 紹介ページ
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290155-liteloader-for-minecraft-1-7-10
