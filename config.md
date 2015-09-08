@@ -19,6 +19,23 @@ http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html
 
 ##MOD
 
+必要なMODは以下の8つです。
+
+* Bamboo-2.6.8.5.jar
+* BiblioCraft[v1.10.6][MC1.7.10].jar
+* Carpenter's Blocks v3.3.7 DEV - MC 1.7.10.jar
+* CustomNPCs_1.7.10.jar
+* Decocraft-2.1.1_1.7.10.jar
+* FillBlankTNT Forge v1.0.2.jar
+* MapleTree Forge V.1.1.31b.jar
+* TooManyItems2014_07_15_1.7.10_Forge.jar
+
+必須では無いですが入れておいた方が良いMOD
+
+* mod_voxelMap_1.5.17_for_1.7.10.litemod
+* liteloader-installer-1.7.10-04.jar （voxelMapを入れるのに必要）
+
+
 ### Bamboo
 竹mod Universal(minecraft1.7.10)(2.6.8.5(defeatedcrow氏製)
 #### 紹介ページ
@@ -76,3 +93,15 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272385-
 #### ダウンロードリンク
 More download versions＞For 1.7.10 Forge version
 http://adf.ly/qLNb6
+
+### VoxelMap
+#### 紹介ページ
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2261180-voxelmap-1-8-1-7-10-1-6-4-a-minimap-and-worldmap
+#### ダウンロードリンク
+http://minecraft.curseforge.com/mc-mods/225179-voxelmap/files
+
+### Liteloader
+#### 紹介ページ
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290155-liteloader-for-minecraft-1-7-10
+#### ダウンロードリンク
+http://minecraft.curseforge.com/mc-mods/225179-voxelmap/files/2252261
