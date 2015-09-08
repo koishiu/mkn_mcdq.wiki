@@ -57,11 +57,18 @@ http://forum.minecraftuser.jp/viewtopic.php?t=6984
 ページ中ほど「Download＞[1.7.10]MapleTree Forge v1.1.31b」
 http://forum.minecraftuser.jp/download/file.php?id=57795
 ***
+### FillBlankTNT
+#### 紹介ページ
+http://forum.minecraftuser.jp/viewtopic.php?f=13&t=6984&start=40
+#### ダウンロードリンク
+ページ中ほど [1.4.6][1.5.x][1.6.x][1.7.x] FillBlankTNT v1.0.0b　整地MOD（埋め立て）　[Forge]
+http://forum.minecraftuser.jp/download/file.php?id=43313
+***
 ### CustomNPCs
 #### 紹介ページ
 http://www26.atwiki.jp/minecraft/pages/878.html
 #### ダウンロードリンク
-http://adf.ly/926215/http://minecraft.curseforge.com/mc-mods/221826-custom-npcs/
+http://adf.ly/926215/http://minecraft.curseforge.com/mc-mods/221826-custom-npcs/files/2228041/download
 ***
 ### TooManyItems
 #### 紹介ページ
