@@ -21,10 +21,10 @@ http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html
 
 必要なMODは以下の11個です。
 
-* [Bamboo-2.6.8.5.jar](#Bamboo)
-* [BiblioCraft[v1.10.6][MC1.7.10].jar](#BiblioCraft)
-* [Carpenter's Blocks v3.3.7 DEV - MC 1.7.10.jar](#Carpenter's Blocks)
-* [CustomNPCs_1.7.10.jar](#CustomNPCs)
+* [Bamboo-2.6.8.5.jar](#bamboo)
+* [BiblioCraft[v1.10.6][MC1.7.10].jar](#bibliocraft)
+* [Carpenter's Blocks v3.3.7 DEV - MC 1.7.10.jar](#carpenter's blocks)
+* [CustomNPCs_1.7.10.jar](#customnpcs)
 * [Decocraft-2.1.1_1.7.10.jar](#Decocraft)
 * [FillBlankTNT Forge v1.0.2.jar](#FillBlankTNT)
 * [MapleTree Forge V.1.1.31b.jar](#MapleTree)
