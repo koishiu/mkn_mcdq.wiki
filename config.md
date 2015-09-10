@@ -19,7 +19,7 @@ http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html
 
 ##MOD
 
-必要なMODは以下の8つです。
+必要なMODは以下の11個です。
 
 * Bamboo-2.6.8.5.jar
 * BiblioCraft[v1.10.6][MC1.7.10].jar
@@ -29,6 +29,9 @@ http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html
 * FillBlankTNT Forge v1.0.2.jar
 * MapleTree Forge V.1.1.31b.jar
 * TooManyItems2014_07_15_1.7.10_Forge.jar
+* malisiscore-1.7.10-0.12.9.jar
+* malisisdoors-1.7.10-1.10.jar
+* BigDoors-1.7.10-1.0.0.jar
 
 必須では無いですが入れておいた方が良いMOD
 
@@ -93,6 +96,22 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1272385-
 #### ダウンロードリンク
 More download versions＞For 1.7.10 Forge version
 http://adf.ly/qLNb6
+***
+### Big Door
+#### 紹介ページ
+http://www.curse.com/mc-mods/minecraft/232398-big-doors
+***
+### MalisisCore
+#### 紹介ページ
+http://minecraft.curseforge.com/mc-mods/223896-malisiscore
+#### ダウンロードリンク
+http://minecraft.curseforge.com/mc-mods/223896-malisiscore/files/2254954
+***
+### MalisisDoors
+#### 紹介ページ
+http://minecraft.curseforge.com/mc-mods/223891-malisisdoors
+#### ダウンロードリンク
+http://minecraft.curseforge.com/mc-mods/223891-malisisdoors/files/2256307
 ***
 ### VoxelMap
 #### 紹介ページ
